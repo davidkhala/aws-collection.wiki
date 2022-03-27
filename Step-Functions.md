@@ -1,0 +1,3 @@
+Execution role
+- StepFunctionsExecutionRoleWithCloudWatchLogsDeliveryFullAccessPolicy
+- StepFunctionsExecutionRoleWithXRayAccessPolicy
