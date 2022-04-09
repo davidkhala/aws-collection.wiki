@@ -1,1 +1,2 @@
-- Schedule auto-down: https://successengineer.medium.com/how-to-automatically-turn-off-your-ec2-instance-in-2021-b73374e51090
+- [Schedule auto-down](https://successengineer.medium.com/how-to-automatically-turn-off-your-ec2-instance-in-2021-b73374e51090) 
+ - powered by CloudWatch alarms 
