@@ -4,3 +4,4 @@
 - Limit: `CloudWatch alarms trigger actions only when the alarm state changes and is maintained for a specified number of periods.`
   - So please please wait for alarm change to a desired state before further action.
 ### Usecase: For multiple EC2
+- AWS has released a new feature that integrates CloudWatch alarms with `AWS Systems Manager OpsCenter`. 
