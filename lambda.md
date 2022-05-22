@@ -5,3 +5,6 @@ if you need a chain of sequential or parallel AWS Lambda functions, using AWS St
 - CloudWatch Event
 - **new** AWS EventBridge
 -  AWS CloudFormation with AWS Serverless Application Model (SAM) templates
+
+## Use container image for lambda function
+- it only supports Amazon ECR image in your private repositories. Your public repositories or [AWS ECR Public Gallery](https://gallery.ecr.aws/) is not supported.
