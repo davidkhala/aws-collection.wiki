@@ -12,17 +12,29 @@
 [https://cn-northwest-1.console.amazonaws.cn/billing/home?paymentInvoiceId=89713865#/paymentsoverview/payments-due ](https://cn-northwest-1.console.amazonaws.cn/billing/home?paymentInvoiceId=89713865#/paymentsoverview/payments-due)
 
 北京区域账单请您付款至：
+
 Account Name开户名称: 北京光环新网科技股份有限公司
+
 Bank Name银行名称: 汇丰银行（中国）有限公司北京分行
+
 Bank Address银行地址: 北京市朝阳区东三环中路5号财富金融中心16-18层
+
 Account Number账户号码: 626-012512-011
+
 Swift code SWIFT 代码: HSBCCNSHBJG
+
 Branch number银行行号: 501100000011
 
 宁夏区域账单请您付款至：
+
 Account Name开户名称: 宁夏西云数据科技有限公司
+
 Bank Name银行名称: 汇丰银行（中国）有限公司北京分行
+
 Bank Address银行地址: 北京市朝阳区东三环中路5号财富金融中心16-18层，100020
+
 Account Number账户号码: 626-023097-012
+
 Swift code SWIFT 代码: HSBCCNSHBJG
+
 Branch number银行行号: 501100000011
