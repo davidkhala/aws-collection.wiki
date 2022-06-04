@@ -9,7 +9,6 @@
 2、您也可以直接去银行柜台进行线下电子资金转账，请您准备好U盾令牌和银行卡。
 
 为了能将您的付款信息和账单进行匹配，请确保正确填写“付款通知号码”至汇款用途、附言和备注中。由于不同银行汇款格式可能稍有不同，所以请在出现汇款用途，附言和备注的信息栏中均填写付款通知号码，这一点非常重要。请您登录“到期付款”页面，“付款通知号码”为账单对应的账单ID（10位蓝色数字），点击该账单ID即可下载PDF电子账单。PDF电子账单中可查看到对应的区域、电子资金转账详细信息。
-[https://cn-northwest-1.console.amazonaws.cn/billing/home?paymentInvoiceId=89713865#/paymentsoverview/payments-due ](https://cn-northwest-1.console.amazonaws.cn/billing/home?paymentInvoiceId=89713865#/paymentsoverview/payments-due)
 
 北京区域账单请您付款至：
 
