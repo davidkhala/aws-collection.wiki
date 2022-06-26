@@ -5,3 +5,7 @@
   - So please please wait for alarm change to a desired state before further action.
 ### Usecase: For multiple EC2
 - AWS has released a new feature that integrates CloudWatch alarms with `AWS Systems Manager OpsCenter`. 
+
+## Amazon Machine Images(AMI)
+- Most of snapshot requires 8GB volume size
+  - What is the possible image to support 1GB size?
