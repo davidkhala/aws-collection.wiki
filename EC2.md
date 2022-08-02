@@ -11,6 +11,6 @@
   - What is the possible image to support 1GB size?
 
 ## Troubleshoot
-- **Q: `CredentialsError: Missing credentials in config`**
-    - apply IAM role(such as 'AdministratorAccess') to EC2
-    - Console -> Service: EC2 -> select an instance -> `Actions` -- `Instance Settings` -- `Attach/Replace IAM Role`
+**Q: `CredentialsError: Missing credentials in config`**
+- apply IAM role(such as 'AdministratorAccess') to EC2
+- Console -> Service: EC2 -> select an instance -> `Actions` -- `Instance Settings` -- `Attach/Replace IAM Role`
