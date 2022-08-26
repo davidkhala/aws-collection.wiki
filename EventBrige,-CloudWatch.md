@@ -3,8 +3,8 @@
 
 
 # EventBridge
-## Minimum information needed for a valid custom event
 We recommend the use of Java package-name style reverse domain-name strings.
+## Minimum information needed for a valid custom event
 When you create custom events they must include the following fields:
 - `detail` – A JSON object that contains information about the event. It can be "{}".
 - `detail-type` – A string that identifies the type of event.
