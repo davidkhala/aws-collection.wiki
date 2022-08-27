@@ -1,3 +1,0 @@
-QuickStart Execution role
-- StepFunctionsExecutionRoleWithCloudWatchLogsDeliveryFullAccessPolicy
-- StepFunctionsExecutionRoleWithXRayAccessPolicy
