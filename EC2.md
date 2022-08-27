@@ -1,3 +1,4 @@
+# EC2
 ## Schedule auto-down
 ### Usecase: Per EC2 instance 
 [powered by CloudWatch alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/UsingAlarmActions.html#AddingStopActions)
@@ -14,3 +15,7 @@
 **Q: `CredentialsError: Missing credentials in config`**
 - apply IAM role(such as 'AdministratorAccess') to EC2
 - Console -> Service: EC2 -> select an instance -> `Actions` -- `Instance Settings` -- `Attach/Replace IAM Role`
+
+# Elastic Block Storage (EBS)
+Size range: 1GB - 16TB
+
