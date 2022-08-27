@@ -1,2 +1,2 @@
 ## Limitation
-- You can't edit the `AWSServiceRoleForAWSCloud9` service-linked role in AWS Cloud9.
+- [Cloud9](https://github.com/davidkhala/aws-collections/wiki/Cloud9#limit).
