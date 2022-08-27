@@ -1,4 +1,6 @@
 Welcome to the khala-aws wiki!
+## Strategy Tools
+- Well-Architected Tool
 
 ## Verify your credential
 - CLI: `aws sts get-caller-identity`
