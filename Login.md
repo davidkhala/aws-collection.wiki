@@ -8,7 +8,9 @@ prerequisite:
   - mapped to david-khala@hotmail.com
 - aws cli installed
 ## Workflow
-1. `aws configure sso`
+1. ```
+   aws configure sso
+   ```
 2. ```
    SSO start URL [None]: https://david-khala.awsapps.com/start
    SSO Region [None]: ap-east-1
@@ -20,6 +22,12 @@ prerequisite:
     CLI profile name [AdministratorAccess-606262941110]: default
    ``` 
 5. Done, you can validate by 
-    ```aws s3 ls``` or ```aws sts get-caller-identity```
+    ```
+   aws s3 ls
+   ``` 
+   Or 
+   ```
+   aws sts get-caller-identity
+   ```
 
 If session timeout, refresh by `aws sso login`
