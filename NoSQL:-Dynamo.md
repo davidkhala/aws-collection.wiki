@@ -1,6 +1,16 @@
 # Dynamo
 
-## usage metrics
+
+## DynamoDB Accelerator (DAX) for microseconds level response time
+DAX addresses three core scenarios: 
+* As an in-memory cache, DAX reduces the response times of eventually consistent read workloads by an order of magnitude from single-digit milliseconds to microseconds. 
+* DAX reduces operational and application complexity by providing a managed service that is API-compatible with DynamoDB. Therefore, it requires only minimal functional changes to use with an existing application. 
+* For read-heavy or bursty workloads, DAX provides increased throughput and potential operational cost savings by reducing the need to overprovision read capacity units. This is especially beneficial for applications that require repeated reads for individual keys.
+
+## Dynamo Upstream
+Natively invoke Lambda
+
+## Usage metrics
 Request unit sizes (for on-demand tables)
 - One read request unit = one strongly consistent read, or two eventually consistent reads, for items up to 4 KB in size.
 - Transactional read requests require two read request units to perform one read for items up to 4 KB.
