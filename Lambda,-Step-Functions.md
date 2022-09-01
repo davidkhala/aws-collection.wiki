@@ -17,10 +17,11 @@ QuickStart Execution role
 
 ## Limit
 - [There is no way to run `npm install` in lambda nodejs environment](https://stackoverflow.com/questions/34437900/how-to-load-npm-modules-in-aws-lambda)
-- you can package and deploy Lambda functions as container images of up to **10 GB** in size.
+- You can package and deploy Lambda functions as container images of up to **10 GB** in size.
 - AWS raises these Concurrent and Memory quotas automatically based on your usage.
 - [10 GB function memory](https://aws.amazon.com/blogs/aws/new-for-aws-lambda-functions-with-up-to-10-gb-of-memory-and-6-vcpus/)
-- 
+- [Scaling Mechanism]: (https://docs.aws.amazon.com/lambda/latest/dg/invocation-scaling.html)
+- Function timeout: 900 seconds
 
 
 ## Reference
