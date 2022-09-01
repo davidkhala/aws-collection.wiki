@@ -10,8 +10,11 @@ Reliability Architecture
 
 
 # Aurora 
-Compared to classic RDS
-- https://medium.com/awesome-cloud/aws-difference-between-amazon-aurora-and-amazon-rds-comparison-aws-aurora-vs-aws-rds-databases-60a69dbec41f
+[Compared to classic RDS](https://medium.com/awesome-cloud/aws-difference-between-amazon-aurora-and-amazon-rds-comparison-aws-aurora-vs-aws-rds-databases-60a69dbec41f)
+- Up to 15 replica
+- Aurora scales faster because 
+  - A new replica can reuse the shared storage volume, can serve queries almost immediately. It doesn’t have to wait to replicate data from the other nodes. 
+  - Aurora does some asynchronous cache replication between nodes, but nothing synchronous. This reduces the inter-node I/O
 
 ## serverless v2
 Provision time over 8 minutes
