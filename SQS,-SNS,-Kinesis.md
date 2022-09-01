@@ -14,6 +14,8 @@
 By default, FIFO queues support up to 300 messages per second (including send, receive and delete)
 - You can enable high throughput mode for FIFO, then 3000 messages per second
 
+# SNS
+- Latency: 30ms
 
 # Kinesis
 Unfortunately, while Kinesis can handle huge amounts of data, it does not auto-scale. Instead, we must explicitly set the throughput by defining the number of shards our stream will consist of, each shard providing a specified capacity.
