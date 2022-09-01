@@ -1,5 +1,3 @@
-
-
 ## Schedule Lambda
 [3 ways to schedule lambda](https://blog.shikisoft.com/3-ways-to-schedule-aws-lambda-and-step-functions-state-machines/)
 - CloudWatch Event
@@ -16,3 +14,12 @@ if you need a chain of sequential or parallel AWS Lambda functions, using AWS St
 QuickStart Execution role
 - StepFunctionsExecutionRoleWithCloudWatchLogsDeliveryFullAccessPolicy
 - StepFunctionsExecutionRoleWithXRayAccessPolicy
+
+## Limit
+- [There is no way to run `npm install` in lambda nodejs environment](https://stackoverflow.com/questions/34437900/how-to-load-npm-modules-in-aws-lambda)
+- you can package and deploy Lambda functions as container images of up to **10 GB** in size.
+
+
+## Reference
+- [serverless-is-dead](https://www.slideshare.net/ChrisMunns/serverless-is-dead-132954772/1)
+- 
