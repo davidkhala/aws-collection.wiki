@@ -6,7 +6,10 @@ https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Core
 
 - A *table* is a collection of *items*. Works as a collection of documents. 
 - Each *item* is a collection of *attributes*. *item* is uniquely identified by *primary keys*.
-- Item represents a single document. Attribuite is a field in document (metastore in SQL)
+- Item represents a single document. Items in DynamoDB are similar in many ways to rows, records or tuples in other database systems.
+- Attribuite is a field in document. 
+  - An attribute is a fundamental data element, something that does not need to be broken down any further.
+  - Attributes in DynamoDB are similar in many ways to fields or columns in other database systems.
 - Beside *primary key*, *secondary indexes* provide more querying flexibility and accelaration
 
 Videos
