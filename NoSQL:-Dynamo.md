@@ -1,5 +1,14 @@
 # Dynamo
 
+## Core Dynamo
+https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html
+
+
+- A *table* is a collection of *items*
+- Each *item* is a collection of *attributes*. *item* is uniquely identified by *primary keys*
+- Beside *primary key*, *secondary indexes* provide more querying flexibility and accelaration
+Videos
+- [table, item and primary keys](https://www.youtube.com/embed/Mw8wCj0gkRc)
 
 ## DynamoDB Accelerator (DAX) for microseconds level response time
 DAX addresses three core scenarios: 
@@ -8,7 +17,9 @@ DAX addresses three core scenarios:
 * For read-heavy or bursty workloads, DAX provides increased throughput and potential operational cost savings by reducing the need to overprovision read capacity units. This is especially beneficial for applications that require repeated reads for individual keys.
 
 ## Dynamo Upstream
-Natively invoke Lambda
+You can use DynamoDB Streams to capture data modification events in DynamoDB tables.
+- A CDC for Dynamo
+- Can natively invoke Lambda
 
 ## Usage metrics
 Request unit sizes (for on-demand tables)
