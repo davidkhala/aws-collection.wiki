@@ -5,11 +5,14 @@ https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Core
 
 
 - A *table* is a collection of *items*. Works as a collection of documents. 
+  - Other than the primary key, *table* is schemaless. Neither the attributes nor their data types need to be defined beforehand. 
 - Each *item* is a collection of *attributes*. *item* is uniquely identified by *primary keys*.
 - Item represents a single document. Items in DynamoDB are similar in many ways to rows, records or tuples in other database systems.
+  - Each item can have its own distinct attributes.
 - Attribuite is a field in document. 
   - An attribute is a fundamental data element, something that does not need to be broken down any further.
   - Attributes in DynamoDB are similar in many ways to fields or columns in other database systems.
+  - Some of the items have a nested attribute (List, Map, String Set, Binary Set, Number Set). nested attributes support up to 32 levels deep.
 - Beside *primary key*, *secondary indexes* provide more querying flexibility and accelaration
 
 Videos
