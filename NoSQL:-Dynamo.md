@@ -1,8 +1,8 @@
 # Dynamo
 
-## Core Dynamo
-https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html
+## [Core Dynamo](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html)
 
+### [table, item, attribute](https://www.youtube.com/embed/Mw8wCj0gkRc)
 
 - A *table* is a collection of *items*. Works as a collection of documents. 
   - Other than the primary key, *table* is schemaless. Neither the attributes nor their data types need to be defined beforehand. 
@@ -10,10 +10,6 @@ https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Core
 - *item* is uniquely identified by *primary keys*.
   - **Type: Partition key**: A simple primary key, composed of one attribute
   - **Type: Partition key and sort key**: a 2-attribute composite primary key. The first attribute is the partition key, and the second attribute is the sort key. **Storage Affinity**: All items with the same partition key value are stored together, in sorted order by sort key value.
-
-  
-
-
 - Item represents a single document. Items in DynamoDB are similar in many ways to rows, records or tuples in other database systems.
   - Each item can have its own distinct attributes.
 - Attribuite is a field in document. 
@@ -22,9 +18,12 @@ https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Core
   - Some of the items have a nested attribute (List, Map, String Set, Binary Set, Number Set). nested attributes support up to 32 levels deep.
 - Beside *primary key*, *secondary indexes* provide more querying flexibility and accelaration
 
-Videos
-- [table, item, attributes](https://www.youtube.com/embed/Mw8wCj0gkRc)
-- 
+### Secondary indexes
+DynamoDB supports two kinds of indexes:
+- **Global secondary index** – An index with a partition key and sort key that can be different from those on the table.
+- **Local secondary index** – An index that has the same partition key as the table, but a different sort key.
+
+
 
 ## DynamoDB Accelerator (DAX) for microseconds level response time
 DAX addresses three core scenarios: 
