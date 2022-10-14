@@ -20,10 +20,11 @@
 
 ### Secondary indexes
 DynamoDB supports two kinds of indexes:
-- **Global secondary index** – An index with a partition key and sort key that can be different from those on the table.
-- **Local secondary index** – An index that has the same partition key as the table, but a different sort key.
+- **Global secondary index** – An index with another attributes as partition key and sort key that can be different from those on the table.
+- **Local secondary index** – An index that has the same partition key as the table, but a different sort key. Similar to set another **sort key** only
 
-
+Every index belongs to a table, which is called the *base table* for the index
+- When you create an index, you have to specify which attributes will be copied, or **projected**, from the base table to the index, otherwise base table attributes will not found in result of query on index. At a minimum, DynamoDB **projects** the key attributes of the base table into the index.
 
 ## DynamoDB Accelerator (DAX) for microseconds level response time
 DAX addresses three core scenarios: 
@@ -42,4 +43,7 @@ Request unit sizes (for on-demand tables)
 - Transactional read requests require two read request units to perform one read for items up to 4 KB.
 - One write request unit = one write, for items up to 1 KB in size.
 - Transactional write requests require two write request units to perform one write for items up to 1 KB.
+
+## Limits
+- Each table in DynamoDB has a quota of 20 global secondary indexes (default quota) and 5 local secondary indexes.
 
