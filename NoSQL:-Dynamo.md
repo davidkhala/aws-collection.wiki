@@ -4,11 +4,13 @@
 https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html
 
 
-- A *table* is a collection of *items*
-- Each *item* is a collection of *attributes*. *item* is uniquely identified by *primary keys*
+- A *table* is a collection of *items*. Works as a collection of documents. 
+- Each *item* is a collection of *attributes*. *item* is uniquely identified by *primary keys*. Item represents a single document. Attribuite is a field in document (metastore in SQL)
 - Beside *primary key*, *secondary indexes* provide more querying flexibility and accelaration
+
 Videos
-- [table, item and primary keys](https://www.youtube.com/embed/Mw8wCj0gkRc)
+- [table, item, attributes](https://www.youtube.com/embed/Mw8wCj0gkRc)
+- 
 
 ## DynamoDB Accelerator (DAX) for microseconds level response time
 DAX addresses three core scenarios: 
