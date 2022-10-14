@@ -6,7 +6,14 @@ https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Core
 
 - A *table* is a collection of *items*. Works as a collection of documents. 
   - Other than the primary key, *table* is schemaless. Neither the attributes nor their data types need to be defined beforehand. 
-- Each *item* is a collection of *attributes*. *item* is uniquely identified by *primary keys*.
+- Each *item* is a collection of *attributes*.
+- *item* is uniquely identified by *primary keys*.
+  - **Type: Partition key**: A simple primary key, composed of one attribute
+  - **Type: Partition key and sort key**: a 2-attribute composite primary key. The first attribute is the partition key, and the second attribute is the sort key. **Storage Affinity**: All items with the same partition key value are stored together, in sorted order by sort key value.
+
+  
+
+
 - Item represents a single document. Items in DynamoDB are similar in many ways to rows, records or tuples in other database systems.
   - Each item can have its own distinct attributes.
 - Attribuite is a field in document. 
