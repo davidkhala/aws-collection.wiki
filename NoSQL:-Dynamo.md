@@ -44,6 +44,10 @@ Request unit sizes (for on-demand tables)
 - One write request unit = one write, for items up to 1 KB in size.
 - Transactional write requests require two write request units to perform one write for items up to 1 KB.
 
+## Resource
+Ecosystem
+- [Dynobase, a big Dynamo fan](https://dynobase.dev/dynamodb-tutorials/)
+
 ## Limits
 - Each table in DynamoDB has a quota of 20 global secondary indexes (default quota) and 5 local secondary indexes.
 
