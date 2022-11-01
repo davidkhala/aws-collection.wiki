@@ -57,7 +57,19 @@ Samples
   - Provides REST API
 Ecosystem
 - [Dynobase, a big Dynamo fan](https://dynobase.dev/dynamodb-tutorials/)
+# Value and Advantages
+- Seamless Data Replication
+  - By default, DynamoDB replicates table data in 3 availability zones within a single region. It allows you to easily recover from any disaster and avoid service disruptions.
+  - In addition, you can use DynamoDB global tables to replicate data across multiple regions (different geolocations) to achieve a higher level of redundancy.
+  - The data replication takes place in near real-time to ensure seamless failover during a disaster while minimizing the data lost.
+- Fast Response Times: single-digit millisecond at any scale. And furthermore with DAX optimized-caching
+
 
 # Limits
-- Each table in DynamoDB has a quota of 20 global secondary indexes (default quota) and 5 local secondary indexes.
+- Limited Querying Options
+  - Each table in DynamoDB has a quota of 20 global secondary indexes (default quota) and 5 local secondary indexes.
+  - Dynamo relies on the indexes for querying tasks and does not allow querying if no indexes are available
+  - Dynamo restricts the complexity of the queries. It does not support table joins
+- Limited Storage Capacities For Items
+  - The size limit for an item is 400KB. And it is hard limit
 
