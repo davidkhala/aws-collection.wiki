@@ -41,6 +41,7 @@ You can use DynamoDB Streams to capture data modification events in DynamoDB tab
 In addition to the Amazon DynamoDB web service, AWS provides a downloadable version of DynamoDB that you can run on your computer and is perfect for development and testing of your code.
 
 
+
 # Usage metrics
 Request unit sizes (for on-demand tables)
 - One read request unit = one strongly consistent read, or two eventually consistent reads, for items up to 4 KB in size.
@@ -50,6 +51,10 @@ Request unit sizes (for on-demand tables)
 
 
 # Resource
+Samples
+- [An aws-samples application](https://github.com/aws-samples/aws-sam-java-rest)
+  - Relies on SAM CLI, DynamoDB Local. Implemented by Java
+  - Provides REST API
 Ecosystem
 - [Dynobase, a big Dynamo fan](https://dynobase.dev/dynamodb-tutorials/)
 
