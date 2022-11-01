@@ -1,8 +1,8 @@
-# Dynamo
 
-## [Core Dynamo](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html)
 
-### [table, item, attribute](https://www.youtube.com/embed/Mw8wCj0gkRc)
+# [Core Dynamo](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html)
+
+## [table, item, attribute](https://www.youtube.com/embed/Mw8wCj0gkRc)
 
 - A *table* is a collection of *items*. Works as a collection of documents. 
   - Other than the primary key, *table* is schemaless. Neither the attributes nor their data types need to be defined beforehand. 
@@ -18,7 +18,7 @@
   - Some of the items have a nested attribute (List, Map, String Set, Binary Set, Number Set). nested attributes support up to 32 levels deep.
 - Beside *primary key*, *secondary indexes* provide more querying flexibility and accelaration
 
-### Secondary indexes
+## Secondary indexes
 DynamoDB supports two kinds of indexes:
 - **Global secondary index** – An index with another attributes as partition key and sort key that can be different from those on the table.
 - **Local secondary index** – An index that has the same partition key as the table, but a different sort key. Similar to set another **sort key** only
@@ -26,28 +26,33 @@ DynamoDB supports two kinds of indexes:
 Every index belongs to a table, which is called the *base table* for the index
 - When you create an index, you have to specify which attributes will be copied, or **projected**, from the base table to the index, otherwise base table attributes will not found in result of query on index. At a minimum, DynamoDB **projects** the key attributes of the base table into the index.
 
-## DynamoDB Accelerator (DAX) for microseconds level response time
+# DynamoDB Accelerator (DAX) for microseconds level response time
 DAX addresses three core scenarios: 
 * As an in-memory cache, DAX reduces the response times of eventually consistent read workloads by an order of magnitude from single-digit milliseconds to microseconds. 
 * DAX reduces operational and application complexity by providing a managed service that is API-compatible with DynamoDB. Therefore, it requires only minimal functional changes to use with an existing application. 
 * For read-heavy or bursty workloads, DAX provides increased throughput and potential operational cost savings by reducing the need to overprovision read capacity units. This is especially beneficial for applications that require repeated reads for individual keys.
 
-## Dynamo Upstream
+# Dynamo Upstream
 You can use DynamoDB Streams to capture data modification events in DynamoDB tables.
 - A CDC for Dynamo
 - Can natively invoke Lambda
 
-## Usage metrics
+# [Dynamo-local](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html)
+In addition to the Amazon DynamoDB web service, AWS provides a downloadable version of DynamoDB that you can run on your computer and is perfect for development and testing of your code.
+
+
+# Usage metrics
 Request unit sizes (for on-demand tables)
 - One read request unit = one strongly consistent read, or two eventually consistent reads, for items up to 4 KB in size.
 - Transactional read requests require two read request units to perform one read for items up to 4 KB.
 - One write request unit = one write, for items up to 1 KB in size.
 - Transactional write requests require two write request units to perform one write for items up to 1 KB.
 
-## Resource
+
+# Resource
 Ecosystem
 - [Dynobase, a big Dynamo fan](https://dynobase.dev/dynamodb-tutorials/)
 
-## Limits
+# Limits
 - Each table in DynamoDB has a quota of 20 global secondary indexes (default quota) and 5 local secondary indexes.
 
