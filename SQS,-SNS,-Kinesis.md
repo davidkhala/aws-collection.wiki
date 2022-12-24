@@ -16,6 +16,7 @@ By default, FIFO queues support up to 300 messages per second (including send, r
 
 ## SQS dead-letter queue
 - The dead-letter queue of a FIFO queue must also be a FIFO queue. Similarly, the dead-letter queue of a standard queue must also be a standard queue.
+
 Setup
 1. create a queue
 2. create a dead-letter queue for an existing queue. 
