@@ -15,8 +15,10 @@ By default, FIFO queues support up to 300 messages per second (including send, r
 - You can enable high throughput mode for FIFO, then 3000 messages per second
 
 ## SQS dead-letter queue
+- The dead-letter queue of a FIFO queue must also be a FIFO queue. Similarly, the dead-letter queue of a standard queue must also be a standard queue.
 Setup
 1. create a queue
+2. create a dead-letter queue for an existing queue. 
 2. [Configuring a dead-letter queue (console) for it](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue.html). SQS does not create the DLQ automatically
 3. Once you complete the debugging, you can use the [dead-letter queue redrive capability](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue-redrive.html) to move the messages back to the source queue via console
 
