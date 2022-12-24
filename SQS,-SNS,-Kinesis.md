@@ -20,6 +20,8 @@ Setup
 2. [Configuring a dead-letter queue (console) for it](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue.html). SQS does not create the DLQ automatically
 3. Once you complete the debugging, you can use the [dead-letter queue redrive capability](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue-redrive.html) to move the messages back to the source queue via console
 
+## Receive message wait time
+Long polling helps reduce the cost of using Amazon SQS by eliminating the number of empty responses (when there are no messages available for a ReceiveMessage request) and false empty responses (when messages are available but aren't included in a response). If a receive request collects the maximum number of messages, it returns immediately and not waits for the polling to time out.
 # SNS
 - Latency: 30ms
 
