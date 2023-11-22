@@ -7,6 +7,7 @@
 - Inference Hours:  time your trained custom model is available to process images (run a model)
   - If you do not deprovision your resources, you will continue to be charged even if no images are processed.
   - $4 / hour
+### Video
 
 ### API call
 Group 1: $0.0013 for 0-1 million images ...
