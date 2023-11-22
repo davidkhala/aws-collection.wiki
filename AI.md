@@ -13,6 +13,7 @@ Group 1: $0.0013 for 0-1 million images ...
 - AssociateFaces / DisassociateFaces
 - CompareFaces / IndexFaces / SearchFacesbyImage / SearchFaces
 - SearchUsersByImage / SearchUsers
-Group 2:
+
+Group 2: $0.0013 for 0-1 million images ...
 - DetectFaces / DetectModerationLabels / DetectLabels / DetectText / DetectPPE / RecognizeCelebrities
 
