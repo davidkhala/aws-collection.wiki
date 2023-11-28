@@ -15,6 +15,8 @@
 **Q: `CredentialsError: Missing credentials in config`**
 - apply IAM role(such as 'AdministratorAccess') to EC2
 - Console -> Service: EC2 -> select an instance -> `Actions` -- `Instance Settings` -- `Attach/Replace IAM Role`
+## Known issue
+No memory usage in native monitoring: every other third-party solution does this out of the box. Oh, and Azure and GCP respective monitoring agents also do this. AWS just doesn't give a single Fuck about this issue.
 
 # Elastic Block Storage (EBS)
 Size range: 1GB - 16TB
