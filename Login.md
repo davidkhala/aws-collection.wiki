@@ -12,6 +12,7 @@ prerequisite:
    aws configure sso
    ```
 2. ```
+   SSO session name (Recommended): desktop
    SSO start URL [None]: https://david-khala.awsapps.com/start
    SSO Region [None]: ap-east-1
    ```
