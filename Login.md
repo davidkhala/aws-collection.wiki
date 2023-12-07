@@ -15,6 +15,7 @@ prerequisite:
    SSO session name (Recommended): desktop
    SSO start URL [None]: https://david-khala.awsapps.com/start
    SSO Region [None]: ap-east-1
+   SSO registration scopes [sso:account:access]:
    ```
 3. login to your aws SSO account in web browser   
 4. ```
