@@ -1,6 +1,10 @@
-- credential config file path
-  - `$env:USERPROFILE\.aws\config` for Windows
-  - `~/. aws/config`
+config file path
+- `$env:USERPROFILE\.aws\config` on Windows
+- `~/.aws/config` on Linux or macOS
+credentials file path
+- `$env:USERPROFILE\.aws\credentials` on Windows
+- `~/.aws/credentials` on Linux or macOS
+
 # SSO
 prerequisite:
 - your AWS SSO start URL
