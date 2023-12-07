@@ -9,7 +9,7 @@ prerequisite:
 - aws cli installed
 ## Workflow
 1. ```
-   aws configure sso --region=ap-east-1
+   aws configure sso
    ```
 2. ```
    SSO start URL [None]: https://david-khala.awsapps.com/start
