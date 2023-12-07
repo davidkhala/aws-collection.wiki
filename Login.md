@@ -25,7 +25,7 @@ prerequisite:
    ``` 
 5. Done, you can validate by 
     ```
-   aws s3 ls
+   aws s3 ls --profile default
    ``` 
    Or 
    ```
