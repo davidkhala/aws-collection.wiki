@@ -2,7 +2,10 @@ config file path
 - `$env:USERPROFILE\.aws\config` on Windows
 - `~/.aws/config` on Linux or macOS
 
-credentials file path
+# credentials file
+wizard: `aws configure`
+
+file path
 - `$env:USERPROFILE\.aws\credentials` on Windows
 - `~/.aws/credentials` on Linux or macOS
 
@@ -14,7 +17,7 @@ prerequisite:
   - `ap-east-1`
 - Map your SSO user/group towards your aws account
   - mapped to david-khala@hotmail.com
-- aws cli installed
+- aws cli
 ## Workflow
 1. ```
    aws configure sso
