@@ -10,6 +10,11 @@
 ## Amazon Machine Images(AMI)
 - Most of snapshot requires 8GB volume size
   - What is the possible image to support 1GB size?
+## User data
+Use case: Scripts or cloud-init can retrieve this data at boot time to automate tasks.
+
+User data is available to the instance via the metadata service at `http://169.254.169.254/latest/user-data`
+
 
 ## Troubleshoot
 **Q: `CredentialsError: Missing credentials in config`**
