@@ -25,6 +25,16 @@ Setup
 
 ## Receive message wait time
 Long polling helps reduce the cost of using Amazon SQS by eliminating the number of empty responses (when there are no messages available for a ReceiveMessage request) and false empty responses (when messages are available but aren't included in a response). If a receive request collects the maximum number of messages, it returns immediately and not waits for the polling to time out.
+
+
+## Visibility timeout
+The visibility timeout begins when a message-queue returns a message. 
+- If the consumer fails to process and delete the message before the visibility timeout expires, the message becomes visible to other consumers.
+- If a message must be received only once, your consumer must delete it within the duration of the visibility timeout.
+- When working with FIFO queues, DeleteMessage operations will fail if the request is received outside of the visibility timeout window. 
+- If the visibility timeout is 0 seconds, the message must be deleted within the same millisecond it was sent, or it is considered abandoned
+
+
 # SNS
 - Latency: 30ms
 
