@@ -28,7 +28,7 @@ Long polling helps reduce the cost of using Amazon SQS by eliminating the number
 
 
 ## Visibility timeout
-The visibility timeout begins when a message-queue returns a message. 
+The visibility timeout begins when a message-queue returns a message. Message is invisible (locked) util timeout ends
 - If the consumer fails to process and delete the message before the visibility timeout expires, the message becomes visible to other consumers.
 - If a message must be received only once, your consumer must delete it within the duration of the visibility timeout.
 - When working with FIFO queues, DeleteMessage operations will fail if the request is received outside of the visibility timeout window. 
