@@ -1,6 +1,11 @@
 Welcome to the khala-aws wiki!
 ## Strategy Tools
 - Well-Architected Tool
+### Disaster recovery strategies
+- using AWS Elastic Disaster Recovery
+- pilot light
+- warm standby
+- multi-site
 
 
 ## AWS Reference
