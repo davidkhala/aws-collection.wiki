@@ -4,4 +4,6 @@ a community-led open source project created in 2013;
 
 # AWS Cloud Development Kit (CDK)
 - an AWS Labs project created in 2018.
-- 
+
+# Refs
+- [學習筆記](https://www.ernestchiang.com/zh/notes/aws/cdk/)
