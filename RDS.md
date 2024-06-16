@@ -1,4 +1,4 @@
-# RDS
+# RDS (classic)
 ## Deployment
 Default: Single DB provision on EC2
 
