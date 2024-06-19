@@ -1,5 +1,6 @@
 Amazon SaaS, not native AWS
 
+Go to [Console](https://quicksight.aws.amazon.com/)
 # [Pricing](https://aws.amazon.com/quicksight/pricing/)
 - Author Pro: $50 user/month
 
