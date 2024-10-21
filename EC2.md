@@ -1,4 +1,6 @@
-# EC2
+`hostnamectl` info
+- Hardware Vendor: Amazon EC2
+- Hardware Model: <instance type. e.g. t3.medium>
 ## Schedule auto-down
 ### Usecase: Per EC2 instance 
 [powered by CloudWatch alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/UsingAlarmActions.html#AddingStopActions)
