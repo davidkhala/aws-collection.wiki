@@ -14,8 +14,9 @@
   - What is the possible image to support 1GB size?
 ## User data
 Use case: Scripts or cloud-init can retrieve this data at boot time to automate tasks.
-
-User data is available to the instance via the metadata service at `http://169.254.169.254/latest/user-data`
+- available in imds endpoint `http://169.254.169.254/latest/user-data`
+## Instance metadata service (imds)
+[details](https://github.com/davidkhala/aws-collections/blob/main/ec2/metadata.md)
 
 
 ## Troubleshoot
