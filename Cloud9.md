@@ -1,4 +1,5 @@
 ## Deprecate
+> On July 25, 2024, Amazon announced they had no plans to introduce new features to Cloud9, and new AWS accounts would no longer have access to Cloud9
 ## Limit
 - You can't edit the `AWSServiceRoleForAWSCloud9` service-linked role in AWS Cloud9.
 
