@@ -1,4 +1,6 @@
-
+# History
+- **Dynamo** developed in response to holiday outages on the Amazon e-commerce platform in 2004
+- **DynamoDB**, which was launched as a database service on AWS in 2012, was built to address the limitations of both SimpleDB and Dynamo.
 
 # [Core Dynamo](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html)
 
