@@ -1,7 +1,7 @@
-Welcome to the khala-aws wiki!
-## Strategy Tools
-[AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
-- [Well-Architected Tool](https://aws.amazon.com/well-architected-tool/)
+Welcome to the aws wiki!
+# History
+[origin](https://aws.amazon.com/about-aws/our-origins/)
+
 
 
 ## Dev Tools
