@@ -8,6 +8,7 @@ Support is a standalone product
 - not cost centre, outsourcing, or sales debt
 
 Practice
+- > Toil is a bug
 - DevOps, SRE
 - not ITIL, Ticket, Escalation, SLA
 
