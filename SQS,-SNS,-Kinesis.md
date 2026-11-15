@@ -47,7 +47,7 @@ Amazon Managed Service for Apache Flink
 ```
 Application (用户点击流)
     ↓
-Kinesis Data Streams
+Kinesis Data Streams (normalized by AWS Glue Schema Registry)
     ↓
 Managed Service for Apache Flink (实时统计:UV,PV, TOP N, 转化率, 风控规则)
 ```
