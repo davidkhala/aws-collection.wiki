@@ -39,4 +39,4 @@ The visibility timeout begins when a message-queue returns a message. Message is
 - Latency: 30ms
 
 # Kinesis
-Unfortunately, while Kinesis can handle huge amounts of data, it does not auto-scale. Instead, we must explicitly set the throughput by defining the number of shards our stream will consist of, each shard providing a specified capacity.
+[tech aspect](https://github.com/davidkhala/aws-collection/blob/main/kinesis)
