@@ -40,3 +40,14 @@ The visibility timeout begins when a message-queue returns a message. Message is
 
 # Kinesis
 [tech aspect](https://github.com/davidkhala/aws-collection/blob/main/kinesis)
+
+Amazon Managed Service for Apache Flink
+- formerly known as #Kinesis Data Analytics#
+
+```
+Application (用户点击流)
+    ↓
+Kinesis Data Streams
+    ↓
+Managed Service for Apache Flink (实时统计:UV,PV, TOP N, 转化率, 风控规则)
+```
