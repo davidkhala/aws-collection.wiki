@@ -1,4 +1,12 @@
 # AWS SES
+
+Questionnaire for prosition
+- Sending domain (e.g., example.com)
+- Estimated daily/monthly email volume
+- Email type (transactional vs. marketing) & sample content/use case
+- Website URL & contact email for bounce/complaint handling
+
+
 SES 可以完全不使用 SMTP
 
 
